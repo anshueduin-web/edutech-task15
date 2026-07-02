@@ -1,0 +1,8 @@
+Metric,Value
+Total Reviews,2000
+Positive,1000
+Negative,1000
+Avg Original Words,746.3
+Avg Cleaned Words,352.5
+Accuracy,79.5
+TF-IDF Features,5000
